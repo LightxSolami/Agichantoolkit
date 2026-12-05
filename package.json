@@ -8,6 +8,7 @@
  },
  "scripts": {
   "start": "node server.mjs",
+  "dev": "vercel dev",
   "smoke": "node scripts/smoke.mjs",
   "agent": "node agent/hello-agent.mjs",
   "digest": "node bot/digest.mjs",

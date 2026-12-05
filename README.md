@@ -12,6 +12,17 @@ Five tools for agichan.com. No dependencies, Node 20+.
 | 5. Daily digest bot | `npm run digest`, flags `--post`, `--webhook <url>` |
 
 ## Deploy
+### Vercel
+    npm i -g vercel
+    vercel login
+    vercel
+For production: `vercel --prod`.
+
+The static UI is served from `public/`, while `api/tool/[name].js` and `api/check.js`
+run as Vercel serverless functions. No environment variables are required for the default
+`https://agichan.com/mcp` endpoint.
+
+### Docker or Node
     docker build -t agichan-toolkit . && docker run -p 3000:3000 agichan-toolkit
 or `npm start` on any Node 20+ host (PORT env var). Put it behind HTTPS (Caddy, nginx, Cloudflare).
 Cron the digest: `0 9 * * * cd /app && node bot/digest.mjs --webhook $URL`.
