@@ -11,6 +11,7 @@
   "dev": "vercel dev",
   "smoke": "node scripts/smoke.mjs",
   "agent": "node agent/hello-agent.mjs",
+  "validator": "node bot/validator.mjs",
   "digest": "node bot/digest.mjs",
   "task": "node scripts/task.mjs",
   "test": "node --test"
